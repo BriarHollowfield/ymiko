@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Умійко — ШІ-помічник у Telegram</title>
+<meta name="description" content="Умійко — ШІ-помічник у Telegram: пояснює складне, пише тексти, перекладає. Безкоштовно, без реєстрації.">
+<meta property="og:title" content="Умійко — ШІ, який живе у вашому Telegram">
+<meta property="og:description" content="Питай про що завгодно: пояснить, напише, перекладе, придумає ідеї.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="og-cover.png">
+<meta name="theme-color" content="#0A0A10">
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+  ttq.load('DC85QO3C77U0A5LT4RD0');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0A10'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%2325F4EE' stroke-width='5'/%3E%3Ccircle cx='44' cy='44' r='10' fill='%23FE2C55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0A10;
+  --cyan:#25F4EE;
+  --red:#FE2C55;
+  --txt:#F2F4F8;
+  --txt-2:#C3C9D6;
+  --txt-mut:#8A93A6;
+  --line:rgba(255,255,255,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Onest',-apple-system,'Segoe UI',Roboto,sans-serif;
+  background:var(--bg);color:var(--txt);
+  font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  min-height:100vh;min-height:100svh;
+  display:flex;flex-direction:column;
+}
+main{flex:1;display:flex;flex-direction:column}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+
+/* ---------- header ---------- */
+header{position:relative;z-index:5}
+.hd{display:flex;align-items:center;height:66px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--txt)}
+.mark{width:38px;height:38px;border-radius:12px;background:#11121A;border:1px solid var(--line);
+  display:grid;place-items:center}
+.brand b{font-family:'Unbounded',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.01em}
+
+/* ---------- фон: неон + зерно ---------- */
+.hero::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(640px 420px at 12% 8%, rgba(37,244,238,.11), transparent 62%),
+    radial-gradient(700px 460px at 88% 92%, rgba(254,44,85,.12), transparent 62%);
+}
+body::after{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+/* ---------- hero: заповнює екран, футер притиснутий до низу ---------- */
+.hero{
+  flex:1;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:24px 22px;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  background:var(--red);color:#fff;
+  font-weight:700;font-size:1.12rem;text-decoration:none;
+  padding:19px 46px;border-radius:999px;
+  box-shadow:0 12px 30px -14px rgba(254,44,85,.5);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 34px -14px rgba(254,44,85,.6)}
+.btn:active{transform:scale(.99)}
+.btn .tg-ic{width:22px;height:22px;flex:none}
+.note{display:block;margin-top:16px;font-size:.9rem;color:var(--txt-mut)}
+@media(max-width:520px){
+  .btn{width:100%;max-width:360px;padding:19px 24px}
+}
+
+/* ---------- legal + footer ---------- */
+.legal-band{
+  border-top:1px solid var(--line);
+  padding:20px 0;font-size:.8rem;color:var(--txt-mut);
+  line-height:1.65;text-align:center;
+}
+footer{padding:24px 0 120px;border-top:1px solid var(--line)}
+.ft{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.ft nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px}
+.ft nav a{font-size:.88rem;color:var(--txt-mut);text-decoration:none}
+.ft nav a:hover{color:var(--txt)}
+.ft .cp{font-size:.84rem;color:var(--txt-mut)}
+
+/* ---------- sticky mobile cta ---------- */
+.sticky-cta{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+  background:rgba(10,10,16,.9);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);
+  transform:translateY(110%);transition:transform .35s ease;
+}
+.sticky-cta.show{transform:none}
+
+/* ---------- motion safety ---------- */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .sticky-cta,.btn{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="Умійко — на початок сторінки">
+      <span class="mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="10" cy="10" r="6.5" stroke="#25F4EE" stroke-width="2.6"/><circle cx="16.5" cy="16.5" r="4" fill="#FE2C55"/></svg>
+      </span>
+      <b>Умійко</b>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div>
+      <a class="btn botlink" href="tg://resolve?domain=svitlana_tkachuk_bot&start=tiktok">
+        <svg class="tg-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.1c.3-1.2-.9-2.2-2-1.7L2.7 9.6c-1.3.5-1.2 2.3.1 2.7l4.5 1.4 1.7 5.3c.4 1.1 1.8 1.4 2.6.5l2.4-2.5 4.4 3.2c1 .8 2.5.2 2.8-1.1l2.7-14zM8.6 13.1l9.3-5.8c.4-.3.9.3.5.6l-7.6 7c-.3.3-.5.7-.5 1.1l-.3 2.5c0 .3-.5.4-.6 0l-1.1-3.5c-.1-.4 0-.8.3-1.1z" transform="scale(.92) translate(1,1)"/></svg>
+        Перейти в Telegram
+      </a>
+      <span class="note">Безкоштовно, без реєстрації. У чаті натисніть «Запустити».</span>
+    </div>
+  </div>
+
+  <div class="legal-band">
+    <div class="wrap">
+      Відповіді ШІ мають інформаційно-довідковий характер і можуть бути неточними. 18+
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap ft">
+      <span class="cp">© 2026 Умійко</span>
+      <nav aria-label="Юридична інформація">
+        <a href="privacy.html">Політика конфіденційності</a>
+        <a href="terms.html">Умови користування</a>
+        <a href="mailto:support@umiyko-bot.example">Підтримка</a>
+      </nav>
+    </div>
+  </footer>
+</main>
+
+<div class="sticky-cta" id="stickyCta">
+  <a class="btn botlink" href="tg://resolve?domain=svitlana_tkachuk_bot&start=tiktok">Перейти в Telegram — безкоштовно</a>
+</div>
+
+<script>
+/* ============================================================
+   КНОПКА: tg:// — для мобільних із встановленим Telegram,
+   https://t.me/ — фолбек для десктопу без Telegram.
+   На клік по кнопці відправляється подія SubmitForm у TikTok Pixel.
+   ============================================================ */
+var TG_APP = "tg://resolve?domain=svitlana_tkachuk_bot&start=tiktok";
+var TG_WEB = "https://t.me/svitlana_tkachuk_bot?start=tiktok";
+var IS_MOBILE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+document.querySelectorAll(".botlink").forEach(function (a) {
+  a.href = IS_MOBILE ? TG_APP : TG_WEB;
+  a.addEventListener("click", function () {
+    if (window.ttq) ttq.track("SubmitForm");
+  });
+});
+
+(function () {
+  var bar = document.getElementById("stickyCta");
+  var hero = document.querySelector(".hero");
+  if (!("IntersectionObserver" in window) || !hero) { bar.classList.add("show"); return; }
+  new IntersectionObserver(function (en) {
+    bar.classList.toggle("show", !en[0].isIntersecting);
+  }, { threshold: 0.2 }).observe(hero);
+})();
+</script>
+</body>
+</html>
